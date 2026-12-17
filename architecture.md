@@ -1,0 +1,5 @@
+# Architecture & Design
+
+Single-page React + Vite static website, hosted by the Webdev preview runtime. No backend, database, external assets or gallery. Source: `src/main.jsx`, global CSS: `src/style.css`, supplied React Bits Radar preserved in `src/components/Radar.jsx` and its original CSS. One WebGL canvas in the hero, auto-paused by component IntersectionObserver, reduced-motion-aware, with a CSS-only mobile fallback.
+
+Design: dark technical editorial minimalism. Principles: clear hierarchy, ample breathing room, specific factual project copy, green accent used sparingly. Palette: near-black forest (`#080d0b`) and radar green (`#3ef09a`) for measured energy and readability. Layout: full-width hero followed by aligned, offset-content section rows and project list. Motifs: precision mono labels, numbered sections, fine green rules. Interactions: direct anchors, project links open new tabs with safe `rel`; no motion required to understand content. Typography: Manrope display/body and DM Mono labels. Brand: Shan (online alias Hasn), a curious hands-on CS student; precise, practical, self-directed.
