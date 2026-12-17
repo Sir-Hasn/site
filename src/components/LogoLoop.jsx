@@ -388,6 +388,7 @@ const createEngine = (root, track, config, setLayout) => {
   const render = now => {
     const cfg = config.current;
     const geo = st.geo;
+    if (!geo || st.period <= 0) return;
     const L = st.length;
     const half = L / 2;
     const T = -st.offset - geo.lead;
